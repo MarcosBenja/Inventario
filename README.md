@@ -4,7 +4,7 @@
 Sistema Web de Control de Inventario para Pequeña Empresa
 
 ## Estudiante
-Axell Leonel Mendoza Diaz
+Marcos Benjamin Morazan Rivas 
 
 ## Descripción general del sistema
 Aplicación web desarrollada para administrar el inventario de una pequeña empresa. Permite gestionar categorías, productos y usuarios, así como registrar los movimientos de entrada y salida de existencias, manteniendo la información de stock actualizada en tiempo real. El sistema cuenta con dos roles de acceso: **Administrador** (control total del sistema) y **Operador** (consulta de información y registro de movimientos).
